@@ -1,0 +1,245 @@
+{
+  "E1": {
+    "P_dqn_better": 1.0,
+    "P_ci": [
+      1.0,
+      1.0
+    ],
+    "welch_t": 10.453902515416994,
+    "welch_p": 2.8835309375273125e-05,
+    "std_dqn": 32.276417950792904,
+    "std_ppo": 55.62578445854005,
+    "levene_p": 0.4635957780690794,
+    "steps200_mwu_p": 0.007290358091535638
+  },
+  "validation_1M": {
+    "dqn": {
+      "test_mean": 242.25036532528443,
+      "test_success": 0.84,
+      "first_200": 190000.0,
+      "train_min": 15.525047409534455
+    },
+    "ppo": {
+      "test_mean": 211.22215352416603,
+      "test_success": 0.92,
+      "first_200": 860000.0,
+      "train_min": 3.1269251823425295
+    }
+  },
+  "E5": [
+    {
+      "group": "Double DQN 1M (seed 0)",
+      "condition": "gravity_-11.9",
+      "success": 0.4,
+      "ret": 138.155,
+      "n": 1
+    },
+    {
+      "group": "Double DQN 1M (seed 0)",
+      "condition": "gravity_-8",
+      "success": 0.88,
+      "ret": 249.29,
+      "n": 1
+    },
+    {
+      "group": "Double DQN 1M (seed 0)",
+      "condition": "nominal",
+      "success": 0.8,
+      "ret": 239.155,
+      "n": 1
+    },
+    {
+      "group": "Double DQN 1M (seed 0)",
+      "condition": "turbulence",
+      "success": 0.42,
+      "ret": 131.057,
+      "n": 1
+    },
+    {
+      "group": "Double DQN 1M (seed 0)",
+      "condition": "wind_10",
+      "success": 0.72,
+      "ret": 208.295,
+      "n": 1
+    },
+    {
+      "group": "Double DQN 1M (seed 0)",
+      "condition": "wind_15",
+      "success": 0.54,
+      "ret": 156.048,
+      "n": 1
+    },
+    {
+      "group": "Double DQN 1M (seed 0)",
+      "condition": "wind_5",
+      "success": 0.76,
+      "ret": 229.97,
+      "n": 1
+    },
+    {
+      "group": "Double DQN 500k (5 seeds)",
+      "condition": "gravity_-11.9",
+      "success": 0.464,
+      "ret": 141.968,
+      "n": 5
+    },
+    {
+      "group": "Double DQN 500k (5 seeds)",
+      "condition": "gravity_-8",
+      "success": 0.876,
+      "ret": 249.326,
+      "n": 5
+    },
+    {
+      "group": "Double DQN 500k (5 seeds)",
+      "condition": "nominal",
+      "success": 0.792,
+      "ret": 226.061,
+      "n": 5
+    },
+    {
+      "group": "Double DQN 500k (5 seeds)",
+      "condition": "turbulence",
+      "success": 0.484,
+      "ret": 143.935,
+      "n": 5
+    },
+    {
+      "group": "Double DQN 500k (5 seeds)",
+      "condition": "wind_10",
+      "success": 0.648,
+      "ret": 187.496,
+      "n": 5
+    },
+    {
+      "group": "Double DQN 500k (5 seeds)",
+      "condition": "wind_15",
+      "success": 0.48,
+      "ret": 140.164,
+      "n": 5
+    },
+    {
+      "group": "Double DQN 500k (5 seeds)",
+      "condition": "wind_5",
+      "success": 0.744,
+      "ret": 210.223,
+      "n": 5
+    },
+    {
+      "group": "PPO 1M (seed 0)",
+      "condition": "gravity_-11.9",
+      "success": 1.0,
+      "ret": 220.535,
+      "n": 1
+    },
+    {
+      "group": "PPO 1M (seed 0)",
+      "condition": "gravity_-8",
+      "success": 0.96,
+      "ret": 231.757,
+      "n": 1
+    },
+    {
+      "group": "PPO 1M (seed 0)",
+      "condition": "nominal",
+      "success": 0.98,
+      "ret": 224.512,
+      "n": 1
+    },
+    {
+      "group": "PPO 1M (seed 0)",
+      "condition": "turbulence",
+      "success": 0.9,
+      "ret": 217.543,
+      "n": 1
+    },
+    {
+      "group": "PPO 1M (seed 0)",
+      "condition": "wind_10",
+      "success": 0.78,
+      "ret": 200.996,
+      "n": 1
+    },
+    {
+      "group": "PPO 1M (seed 0)",
+      "condition": "wind_15",
+      "success": 0.54,
+      "ret": 148.056,
+      "n": 1
+    },
+    {
+      "group": "PPO 1M (seed 0)",
+      "condition": "wind_5",
+      "success": 0.9,
+      "ret": 217.308,
+      "n": 1
+    },
+    {
+      "group": "PPO 500k (5 seeds)",
+      "condition": "gravity_-11.9",
+      "success": 0.0,
+      "ret": -92.987,
+      "n": 5
+    },
+    {
+      "group": "PPO 500k (5 seeds)",
+      "condition": "gravity_-8",
+      "success": 0.0,
+      "ret": -44.766,
+      "n": 5
+    },
+    {
+      "group": "PPO 500k (5 seeds)",
+      "condition": "nominal",
+      "success": 0.0,
+      "ret": -70.344,
+      "n": 5
+    },
+    {
+      "group": "PPO 500k (5 seeds)",
+      "condition": "turbulence",
+      "success": 0.0,
+      "ret": -73.626,
+      "n": 5
+    },
+    {
+      "group": "PPO 500k (5 seeds)",
+      "condition": "wind_10",
+      "success": 0.0,
+      "ret": -95.181,
+      "n": 5
+    },
+    {
+      "group": "PPO 500k (5 seeds)",
+      "condition": "wind_15",
+      "success": 0.0,
+      "ret": -110.025,
+      "n": 5
+    },
+    {
+      "group": "PPO 500k (5 seeds)",
+      "condition": "wind_5",
+      "success": 0.0,
+      "ret": -79.937,
+      "n": 5
+    }
+  ],
+  "SB3": {
+    "mean": {
+      "dqn": 229.27,
+      "ppo": -38.67
+    },
+    "std": {
+      "dqn": NaN,
+      "ppo": NaN
+    },
+    "n": {
+      "dqn": 1,
+      "ppo": 1
+    },
+    "success": {
+      "dqn": 0.56,
+      "ppo": 0.0
+    }
+  }
+}

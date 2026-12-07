@@ -1,0 +1,3 @@
+algo,variant,reward,n,mean,iqm,ci_lo,ci_hi,std,success,success_iqm,solved_seeds,steps_to_200_median,reached_200,auc,collapses_per_run,train_min,main_fires,side_fires,ep_len
+dqn,full,shaped,5,229.633,229.497,198.273,264.754,32.276,0.798,0.797,4,130000.0,5,141.066,4.6,7.236,86.508,69.05,230.336
+ppo,full,shaped,5,-71.032,-61.843,-131.536,-19.223,55.626,0.0,0.0,0,,0,-168.406,2.4,1.572,570.166,402.762,996.428

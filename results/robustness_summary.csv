@@ -1,0 +1,29 @@
+group,condition,success,ret,n
+Double DQN 1M (seed 0),gravity_-11.9,0.4,138.15487274108693,1
+Double DQN 1M (seed 0),gravity_-8,0.88,249.2900608127624,1
+Double DQN 1M (seed 0),nominal,0.8,239.15474255479484,1
+Double DQN 1M (seed 0),turbulence,0.42,131.05678039638588,1
+Double DQN 1M (seed 0),wind_10,0.72,208.295471387917,1
+Double DQN 1M (seed 0),wind_15,0.54,156.04804998117814,1
+Double DQN 1M (seed 0),wind_5,0.76,229.97047933362725,1
+Double DQN 500k (5 seeds),gravity_-11.9,0.4640000000000001,141.9681511919043,5
+Double DQN 500k (5 seeds),gravity_-8,0.876,249.32576408439718,5
+Double DQN 500k (5 seeds),nominal,0.792,226.0608993707573,5
+Double DQN 500k (5 seeds),turbulence,0.484,143.93549456592177,5
+Double DQN 500k (5 seeds),wind_10,0.648,187.4958491918909,5
+Double DQN 500k (5 seeds),wind_15,0.48,140.16381210695667,5
+Double DQN 500k (5 seeds),wind_5,0.744,210.22270634749347,5
+PPO 1M (seed 0),gravity_-11.9,1.0,220.5345329977996,1
+PPO 1M (seed 0),gravity_-8,0.96,231.7574525083599,1
+PPO 1M (seed 0),nominal,0.98,224.511591141918,1
+PPO 1M (seed 0),turbulence,0.9,217.54316952315105,1
+PPO 1M (seed 0),wind_10,0.78,200.99554499445327,1
+PPO 1M (seed 0),wind_15,0.54,148.05647463799068,1
+PPO 1M (seed 0),wind_5,0.9,217.30808899044865,1
+PPO 500k (5 seeds),gravity_-11.9,0.0,-92.98679210031824,5
+PPO 500k (5 seeds),gravity_-8,0.0,-44.76577190124678,5
+PPO 500k (5 seeds),nominal,0.0,-70.34356213735366,5
+PPO 500k (5 seeds),turbulence,0.0,-73.62579072552896,5
+PPO 500k (5 seeds),wind_10,0.0,-95.18067308287151,5
+PPO 500k (5 seeds),wind_15,0.0,-110.02473201509365,5
+PPO 500k (5 seeds),wind_5,0.0,-79.93662656719418,5
