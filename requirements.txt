@@ -1,0 +1,9 @@
+gymnasium[box2d]>=1.1
+torch>=2.2
+numpy
+pandas
+scipy
+matplotlib
+pillow
+stable-baselines3>=2.3   # reference implementation only (sb3_reference.py)
+# ffmpeg must be on PATH for record_demo.py
