@@ -1,0 +1,12 @@
+python3 train.py --algo dqn --seed 100 --steps 500000
+python3 train.py --algo ppo --seed 100 --steps 500000
+python3 train.py --algo dqn --seed 101 --steps 500000
+python3 train.py --algo ppo --seed 101 --steps 500000
+python3 train.py --algo dqn --seed 102 --steps 500000
+python3 train.py --algo ppo --seed 102 --steps 500000
+python3 train.py --algo dqn --seed 103 --steps 500000
+python3 train.py --algo ppo --seed 103 --steps 500000
+python3 train.py --algo dqn --seed 104 --steps 500000
+python3 train.py --algo ppo --seed 104 --steps 500000
+python3 sb3_reference.py --algo dqn --seed 0 --steps 500000
+python3 sb3_reference.py --algo ppo --seed 0 --steps 500000
