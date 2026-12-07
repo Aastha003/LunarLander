@@ -1,0 +1,80 @@
+finished: python3 train.py --algo ppo --seed 100 --steps 500000
+finished: python3 train.py --algo dqn --seed 100 --steps 500000
+finished: python3 train.py --algo dqn --seed 101 --steps 500000
+finished: python3 train.py --algo ppo --seed 101 --steps 500000
+finished: python3 train.py --algo ppo --seed 102 --steps 500000
+finished: python3 train.py --algo dqn --seed 102 --steps 500000
+finished: python3 train.py --algo dqn --seed 103 --steps 500000
+finished: python3 train.py --algo ppo --seed 103 --steps 500000
+finished: python3 train.py --algo ppo --seed 104 --steps 500000
+finished: python3 train.py --algo dqn --seed 104 --steps 500000
+finished: python3 sb3_reference.py --algo ppo --seed 0 --steps 500000
+finished: python3 sb3_reference.py --algo dqn --seed 0 --steps 500000
+{'algo': 'dqn', 'seed': 100, 'condition': 'nominal', 'mean_return': np.float64(261.6010923774381), 'success': np.float64(0.94)}
+{'algo': 'dqn', 'seed': 100, 'condition': 'wind_5', 'mean_return': np.float64(261.7930870771146), 'success': np.float64(0.94)}
+{'algo': 'dqn', 'seed': 100, 'condition': 'wind_10', 'mean_return': np.float64(237.478141484328), 'success': np.float64(0.86)}
+{'algo': 'dqn', 'seed': 100, 'condition': 'wind_15', 'mean_return': np.float64(191.60426951023427), 'success': np.float64(0.66)}
+{'algo': 'dqn', 'seed': 100, 'condition': 'turbulence', 'mean_return': np.float64(208.5789303784026), 'success': np.float64(0.76)}
+{'algo': 'dqn', 'seed': 100, 'condition': 'gravity_-8', 'mean_return': np.float64(252.46622157039755), 'success': np.float64(0.92)}
+Traceback (most recent call last):
+  File "/home/claude/lunarlander-rl/robustness.py", line 52, in <module>
+    main()
+    ~~~~^^
+  File "/home/claude/lunarlander-rl/robustness.py", line 44, in main
+    res = pd.DataFrame(evaluate(pol, a.episodes, 2_000_000 + 1000 * meta["seed"], env_kwargs=kw))
+                       ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+  File "/home/claude/lunarlander-rl/rl/common.py", line 82, in evaluate
+    envs = [make_env(**env_kwargs) for _ in range(k)]
+            ~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/claude/lunarlander-rl/rl/common.py", line 52, in make_env
+    env = gym.make(ENV_ID, render_mode=render_mode, **env_kwargs)
+  File "/usr/local/lib/python3.13/site-packages/gymnasium/envs/registration.py", line 738, in make
+    env = env_creator(**env_spec_kwargs)  # ty:ignore[call-top-callable]
+  File "/usr/local/lib/python3.13/site-packages/gymnasium/envs/box2d/lunar_lander.py", line 231, in __init__
+    assert -12.0 < gravity and gravity < 0.0, (
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: gravity (current value: -12.0) must be between -12 and 0
+  algo variant  reward  n    mean     iqm   ci_lo   ci_hi    std  success  success_iqm  solved_seeds  steps_to_200_median  reached_200     auc  collapses_per_run  train_min  main_fires  side_fires  ep_len
+0  dqn    full  shaped  5  229.63  229.50  198.27  264.75  32.28      0.8          0.8             4             130000.0            5  141.07                4.6       7.24       86.51       69.05  230.34
+1  ppo    full  shaped  5  -71.03  -61.84 -131.54  -19.22  55.63      0.0          0.0             0                  NaN            0 -168.41                2.4       1.57      570.17      402.76  996.43
+/usr/local/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/claude/lunarlander-rl/analysis.py:167: UserWarning: Tight layout not applied. The bottom and top margins cannot be made large enough to accommodate all Axes decorations.
+  fig.tight_layout(); fig.savefig(f"{FIG}/e1_efficiency.png"); plt.close(fig)
+{
+  "E1": {
+    "P_dqn_better": 1.0,
+    "P_ci": [
+      1.0,
+      1.0
+    ],
+    "welch_t": 10.453902515416994,
+    "welch_p": 2.8835309375273125e-05,
+    "std_dqn": 32.276417950792904,
+    "std_ppo": 55.62578445854005,
+    "levene_p": 0.4635957780690794,
+    "steps200_mwu_p": 0.007290358091535638
+  },
+  "SB3": {
+    "mean": {
+      "dqn": 229.27,
+      "ppo": -38.67
+    },
+    "std": {
+      "dqn": NaN,
+      "ppo": NaN
+    },
+    "n": {
+      "dqn": 1,
+      "ppo": 1
+    },
+    "success": {
+      "dqn": 0.56,
+      "ppo": 0.0
+    }
+  }
+}

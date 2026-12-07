@@ -1,0 +1,1 @@
+{'algo': 'ppo', 'seed': 0, 'train_time_s': 108.76360630989075, 'test_mean': np.float64(-38.67016515318597), 'test_success': 0.0}

@@ -1,0 +1,1 @@
+{'algo': 'dqn', 'seed': 0, 'train_time_s': 529.8300659656525, 'test_mean': np.float64(229.2675228184328), 'test_success': 0.56}
